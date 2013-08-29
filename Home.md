@@ -1,2 +1,7 @@
 Welcome to the Super Mario Paint wiki!
 I may or may not add more things as time goes by.
+
+This page will document a few requests and / or add-ons that I will at least consider after the main program engine is done being programmed.
+
+##  Planned Features
+*Layers of notes
