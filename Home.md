@@ -5,3 +5,4 @@ This page will document a few requests and / or add-ons that I will at least con
 
 ##  Planned Features
 * Layers of notes
+* Mute notes (implemented - November 16, 2013)
