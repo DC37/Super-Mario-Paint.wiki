@@ -1,5 +1,5 @@
 ## **THE GITHUB WORKFLOW**
 
-### _Setting up your fork_
+### _Set up your fork_
 
-### _Syncing your fork_
+### _Sync your fork_
