@@ -1,3 +1,5 @@
-# Setting up your fork
+## **THE GITHUB WORKFLOW**
 
-# Syncing your fork
+### _Setting up your fork_
+
+### _Syncing your fork_
